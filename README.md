@@ -2,20 +2,36 @@
 
 My personal journal that I will use to log information that I believe will come in hand one day.
 
-The logs will classify into three types: 
+The logs will categorised into three cases: 
 
 - concepts
 - commands
 - problems
 
+where in each case the logs will be stored under the directory it relates to 
+
+for example:
+
+- docker
+- shell
+- javascript
+
 
 ## Commands 
-- ./newentry.sh {Case} "{title of the log}";
+- ./newentry.sh {Case} {domain} "{title of the log}";
 
 ## Cases
 - concepts
 - commands
 - problems
+
+## Domains
+
+Domains are technical areas that each journal entry belongs to. Used to organise related knowledge together across different cases.
+
+New domains can be added whenever a new area of technology is explored
+
+
 
 
 ## Plans for future use
