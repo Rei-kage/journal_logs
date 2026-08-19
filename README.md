@@ -31,7 +31,7 @@ use this to enter a log
 
 Domains are technical areas that each journal entry belongs to. Used to organise related knowledge together across different cases.
 
-New domains can be added whenever a new area of technology is explored
+New formatted_domains can be added whenever a new area of technology is explored
 
 
 
