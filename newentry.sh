@@ -59,8 +59,9 @@ cp "$TEMPLATE" "$OUTPUT"
  
 sed -i "s/{{TITLE}}/$TITLE/g" "$OUTPUT" 
 sed -i "s/{{DATE}}/$today/g" "$OUTPUT" 
- 
-     
+
+
+echo "Created Journal entry: $OUTPUT"
  
  
  
