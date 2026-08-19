@@ -18,6 +18,8 @@ for example:
 
 
 ## Commands 
+use this to enter a log
+
 - ./newentry.sh {Case} {domain} "{title of the log}";
 
 ## Cases
